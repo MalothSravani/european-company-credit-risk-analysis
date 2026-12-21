@@ -1,0 +1,51 @@
+column,missing_count,missing_percent,dtype
+Turnover.2015,145,0.12,float64
+Turnover.2016,77,0.06,float64
+ROE.2016,72,0.06,float64
+ROE.2015,73,0.06,float64
+EBIT.2016,46,0.04,float64
+EBIT.2015,50,0.04,float64
+PLTax.2015,51,0.04,float64
+PLTax.2016,49,0.04,float64
+TAsset.2016,44,0.04,float64
+TAsset.2015,49,0.04,float64
+ROE.2019,15,0.01,float64
+ROE.2017,7,0.01,float64
+ROE.2018,14,0.01,float64
+Company name,1,0.0,object
+Turnover.2017,0,0.0,int64
+Turnover.2018,0,0.0,int64
+Turnover.2020,0,0.0,int64
+No,0,0.0,int64
+PLTax.2017,2,0.0,float64
+PLTax.2018,2,0.0,float64
+PLTax.2019,2,0.0,float64
+PLTax.2020,2,0.0,float64
+EBIT.2018,1,0.0,float64
+EBIT.2017,1,0.0,float64
+EBIT.2020,4,0.0,float64
+EBIT.2019,1,0.0,float64
+Turnover.2019,0,0.0,int64
+Region,1,0.0,object
+MScore.2020,0,0.0,object
+MScore.2019,0,0.0,object
+MScore.2018,0,0.0,object
+MScore.2017,0,0.0,object
+MScore.2016,0,0.0,object
+MScore.2015,0,0.0,object
+Leverage.2018,0,0.0,float64
+Leverage.2019,0,0.0,float64
+Leverage.2020,0,0.0,float64
+Sector 2,0,0.0,object
+Sector 1,0,0.0,object
+NACE code,0,0.0,int64
+Country,0,0.0,object
+ROE.2020,6,0.0,float64
+Leverage.2017,0,0.0,float64
+Leverage.2016,0,0.0,float64
+Leverage.2015,0,0.0,float64
+TAsset.2020,0,0.0,int64
+TAsset.2018,0,0.0,int64
+TAsset.2019,0,0.0,int64
+TAsset.2017,0,0.0,int64
+_source_sheet,0,0.0,object

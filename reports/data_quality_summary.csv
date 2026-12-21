@@ -1,0 +1,6 @@
+metric,value
+row_count,121253
+column_count,50
+duplicate_full_rows,0
+duplicate_company_names,1596
+rows_with_any_missing_value,245
