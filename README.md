@@ -298,6 +298,7 @@ This project is developed for educational, analytical, and demonstration purpose
 **Maloth Sravani**
 
 GitHub: [https://github.com/MalothSravani](https://github.com/)
+Live Demo: https://european-company-credit-risk-analysis-w5dffytfdwfzp4xhrhpaib.streamlit.app/
 
 
 
